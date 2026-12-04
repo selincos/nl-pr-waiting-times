@@ -1,0 +1,1827 @@
+{
+ "updated": "2026-12-04",
+ "thread": "https://www.reddit.com/r/Netherlands/comments/1djdmsi/permanent_residence_permit_application_waiting/",
+ "entries": [
+  {
+   "submitted": "2024-06-13",
+   "timing": "before",
+   "amount": [
+    [
+     3,
+     "month"
+    ]
+   ],
+   "decided": "2024-09-18",
+   "success": true,
+   "id": "lnptfq0"
+  },
+  {
+   "submitted": "2024-10-08",
+   "timing": "after",
+   "amount": [
+    [
+     3,
+     "month"
+    ]
+   ],
+   "decided": "2024-11-18",
+   "success": true,
+   "id": "lqwwdr7",
+   "type": "nl"
+  },
+  {
+   "submitted": "2024-09-01",
+   "timing": "on",
+   "decided": "2024-10-03",
+   "success": true,
+   "id": "lr9agf0"
+  },
+  {
+   "submitted": "2024-06-12",
+   "timing": "before",
+   "amount": [
+    [
+     2.5,
+     "month"
+    ]
+   ],
+   "approx": true,
+   "decided": "2024-09-16",
+   "success": true,
+   "id": "lneii3a"
+  },
+  {
+   "submitted": "2024-12-16",
+   "timing": "after",
+   "amount": [
+    [
+     3,
+     "month"
+    ]
+   ],
+   "decided": "2025-01-30",
+   "success": true,
+   "id": "m8i1aty"
+  },
+  {
+   "submitted": "2025-01-03",
+   "timing": "after",
+   "amount": [
+    [
+     2,
+     "month"
+    ]
+   ],
+   "decided": "2025-02-10",
+   "success": true,
+   "id": "mc2b4gs"
+  },
+  {
+   "submitted": "2024-10-29",
+   "timing": "after",
+   "amount": [
+    [
+     2,
+     "month"
+    ]
+   ],
+   "decided": "2024-12-12",
+   "success": true,
+   "id": "m1cnat6",
+   "type": "nl"
+  },
+  {
+   "submitted": "2024-08-02",
+   "timing": "before",
+   "amount": [
+    [
+     29,
+     "day"
+    ]
+   ],
+   "decided": "2024-11-07",
+   "success": true,
+   "id": "lndsi9x"
+  },
+  {
+   "submitted": "2024-09-30",
+   "timing": "after",
+   "amount": [
+    [
+     20,
+     "day"
+    ]
+   ],
+   "decided": "2024-11-06",
+   "success": true,
+   "id": "lutx7g7",
+   "type": "nl"
+  },
+  {
+   "submitted": "2024-09-30",
+   "timing": "after",
+   "amount": [
+    [
+     2,
+     "year"
+    ]
+   ],
+   "approx": true,
+   "decided": "2024-11-04",
+   "success": true,
+   "id": "lvhgqsv"
+  },
+  {
+   "submitted": "2024-10-31",
+   "timing": "after",
+   "decided": "2025-02-04",
+   "success": true,
+   "id": "m2btv6p",
+   "type": "nl"
+  },
+  {
+   "submitted": "2024-10-31",
+   "timing": "before",
+   "amount": [
+    [
+     3,
+     "month"
+    ]
+   ],
+   "decided": "2025-02-11",
+   "success": true,
+   "id": "m6wt5gy"
+  },
+  {
+   "submitted": "2025-07-02",
+   "timing": "before",
+   "amount": [
+    [
+     2,
+     "month"
+    ]
+   ],
+   "decided": "2025-11-27",
+   "success": true,
+   "id": "no32cz1"
+  },
+  {
+   "submitted": "2026-06-01",
+   "timing": "before",
+   "amount": [
+    [
+     3,
+     "month"
+    ]
+   ],
+   "decided": "2026-09-01",
+   "success": true,
+   "id": "p756z0w"
+  },
+  {
+   "submitted": "2026-07-20",
+   "timing": "before",
+   "amount": [
+    [
+     40,
+     "day"
+    ]
+   ],
+   "decided": "2026-09-22",
+   "success": true,
+   "id": "p8qg9ez"
+  },
+  {
+   "submitted": "2026-08-25",
+   "timing": "after",
+   "decided": "2026-11-10",
+   "success": true,
+   "id": "19rhmrlr1qpwl"
+  },
+  {
+   "submitted": "2024-12-17",
+   "timing": "after",
+   "amount": [
+    [
+     3,
+     "month"
+    ]
+   ],
+   "decided": "2025-02-07",
+   "success": true,
+   "id": "ma3dmpa"
+  },
+  {
+   "submitted": "2024-10-31",
+   "timing": "before",
+   "amount": [
+    [
+     3,
+     "month"
+    ]
+   ],
+   "decided": "2025-02-03",
+   "success": true,
+   "id": "mbfyjxj"
+  },
+  {
+   "submitted": "2025-01-07",
+   "timing": "after",
+   "amount": [
+    [
+     4,
+     "month"
+    ]
+   ],
+   "decided": "2025-03-10",
+   "success": true,
+   "id": "mh48o3v"
+  },
+  {
+   "submitted": "2025-09-02",
+   "timing": "after",
+   "decided": "2025-10-06",
+   "success": true,
+   "id": "nhc9ytr",
+   "type": "nl"
+  },
+  {
+   "submitted": "2026-01-19",
+   "timing": "after",
+   "amount": [
+    [
+     1.5,
+     "year"
+    ]
+   ],
+   "decided": "2026-03-02",
+   "success": true,
+   "id": "o3euu6l"
+  },
+  {
+   "submitted": "2026-04-10",
+   "timing": "after",
+   "decided": "2026-05-29",
+   "success": null,
+   "id": "ooc3blb"
+  },
+  {
+   "submitted": "2026-06-01",
+   "timing": "after",
+   "decided": "2026-07-13",
+   "success": true,
+   "id": "osqpeif",
+   "type": "eu"
+  },
+  {
+   "submitted": "2026-05-07",
+   "timing": "before",
+   "amount": [
+    [
+     2,
+     "month"
+    ]
+   ],
+   "decided": "2026-09-16",
+   "success": true,
+   "id": "otagtf2"
+  },
+  {
+   "submitted": "2026-06-05",
+   "timing": "before",
+   "amount": [
+    [
+     2,
+     "month"
+    ]
+   ],
+   "decided": "2026-08-24",
+   "success": true,
+   "id": "ow9wgy6",
+   "type": "nl"
+  },
+  {
+   "submitted": "2026-06-01",
+   "timing": "before",
+   "amount": [
+    [
+     3,
+     "month"
+    ]
+   ],
+   "decided": "2026-09-01",
+   "success": true,
+   "id": "p2bzlu5"
+  },
+  {
+   "submitted": "2026-06-01",
+   "timing": "before",
+   "amount": [
+    [
+     3,
+     "month"
+    ]
+   ],
+   "decided": "2026-09-01",
+   "success": true,
+   "id": "p759ub6"
+  },
+  {
+   "submitted": "2026-07-28",
+   "timing": "before",
+   "amount": [
+    [
+     1,
+     "month"
+    ]
+   ],
+   "decided": "2026-09-24",
+   "success": true,
+   "id": "pc5yhg0"
+  },
+  {
+   "submitted": "2026-08-12",
+   "timing": "before",
+   "amount": [
+    [
+     1.5,
+     "month"
+    ]
+   ],
+   "decided": "2026-10-21",
+   "success": true,
+   "id": "pff83tt"
+  },
+  {
+   "submitted": "2026-08-06",
+   "timing": "before",
+   "amount": [
+    [
+     3,
+     "month"
+    ]
+   ],
+   "decided": "2026-11-06",
+   "success": true,
+   "id": "19s9w3a9q4xwi",
+   "type": "eu"
+  },
+  {
+   "submitted": "2026-09-07",
+   "timing": "after",
+   "decided": "2026-11-12",
+   "success": true,
+   "id": "19sj9nxr2q6qt",
+   "type": "eu"
+  },
+  {
+   "submitted": "2024-10-10",
+   "timing": "after",
+   "amount": [
+    [
+     1,
+     "year"
+    ],
+    [
+     2,
+     "month"
+    ]
+   ],
+   "decided": "2024-12-13",
+   "success": true,
+   "id": "lt5j5hv",
+   "type": "eu"
+  },
+  {
+   "submitted": "2024-10-03",
+   "timing": "after",
+   "amount": [
+    [
+     1.5,
+     "month"
+    ]
+   ],
+   "decided": "2024-11-08",
+   "success": true,
+   "id": "lw2ufbg"
+  },
+  {
+   "submitted": "2024-11",
+   "timing": "before",
+   "amount": [
+    [
+     2.5,
+     "month"
+    ]
+   ],
+   "approx": true,
+   "decided": "2025-02-12",
+   "success": null,
+   "id": "mbgdm1j"
+  },
+  {
+   "submitted": "2025-06-01",
+   "timing": "before",
+   "amount": [
+    [
+     3,
+     "month"
+    ]
+   ],
+   "decided": "2025-09-01",
+   "success": true,
+   "id": "nbt2sm2"
+  },
+  {
+   "submitted": "2025-06-11",
+   "timing": "before",
+   "amount": [
+    [
+     2.5,
+     "month"
+    ]
+   ],
+   "decided": "2025-09-02",
+   "success": true,
+   "id": "ncq9zkd",
+   "type": "nl"
+  },
+  {
+   "submitted": "2026-01-20",
+   "timing": "after",
+   "amount": [
+    [
+     19,
+     "day"
+    ]
+   ],
+   "decided": "2026-03-04",
+   "success": true,
+   "id": "o8o68qk",
+   "type": "nl"
+  },
+  {
+   "submitted": "2026-05-15",
+   "timing": "before",
+   "amount": [
+    [
+     3,
+     "month"
+    ]
+   ],
+   "decided": "2026-08-25",
+   "success": true,
+   "id": "p68gnww",
+   "type": "eu"
+  },
+  {
+   "submitted": "2026-07-17",
+   "timing": "after",
+   "decided": "2026-09-09",
+   "success": true,
+   "id": "p8uyens",
+   "type": "eu"
+  },
+  {
+   "submitted": "2026-07-07",
+   "timing": "before",
+   "amount": [
+    [
+     2,
+     "month"
+    ]
+   ],
+   "decided": "2026-09-14",
+   "success": true,
+   "id": "p7763ce",
+   "type": "eu"
+  },
+  {
+   "submitted": "2026-06-04",
+   "timing": "before",
+   "amount": [
+    [
+     3,
+     "month"
+    ]
+   ],
+   "approx": true,
+   "decided": "2026-09-01",
+   "success": true,
+   "id": "p7cit9o",
+   "type": "nl"
+  },
+  {
+   "submitted": "2026-07-23",
+   "timing": "after",
+   "decided": "2026-09-15",
+   "success": true,
+   "id": "p9zy695"
+  },
+  {
+   "submitted": "2026-05-19",
+   "timing": "before",
+   "amount": [
+    [
+     2,
+     "month"
+    ],
+    [
+     26,
+     "day"
+    ]
+   ],
+   "decided": "2026-09-18",
+   "success": null,
+   "id": "pa4ngc0"
+  },
+  {
+   "submitted": "2026-07-28",
+   "timing": "after",
+   "decided": "2026-10-30",
+   "success": true,
+   "id": "19s8g4d2gw3oi",
+   "type": "nl"
+  },
+  {
+   "submitted": "2026-08-21",
+   "timing": "before",
+   "amount": [
+    [
+     10,
+     "day"
+    ]
+   ],
+   "decided": "2026-11-12",
+   "success": true,
+   "id": "19sqb20nqsote"
+  },
+  {
+   "submitted": "2026-08-21",
+   "timing": null,
+   "decided": null,
+   "success": null,
+   "id": "19sqgleja3elf"
+  },
+  {
+   "submitted": "2024-05-31",
+   "timing": null,
+   "decided": "2024-09-02",
+   "success": true,
+   "id": "ll6jfrd"
+  },
+  {
+   "submitted": "2024-06-17",
+   "timing": null,
+   "decided": "2024-09-06",
+   "success": true,
+   "id": "llxno63"
+  },
+  {
+   "submitted": "2024-09-19",
+   "timing": "after",
+   "amount": [
+    [
+     2,
+     "week"
+    ]
+   ],
+   "approx": true,
+   "decided": "2024-10-24",
+   "success": true,
+   "id": "lthc6pp"
+  },
+  {
+   "submitted": "2024-09-29",
+   "timing": "after",
+   "amount": [
+    [
+     1,
+     "month"
+    ]
+   ],
+   "decided": "2024-11-01",
+   "success": true,
+   "id": "luuj33z",
+   "type": "eu"
+  },
+  {
+   "submitted": "2024-10-10",
+   "timing": "after",
+   "amount": [
+    [
+     4,
+     "month"
+    ]
+   ],
+   "decided": "2024-11-08",
+   "success": true,
+   "id": "lw2i1vt"
+  },
+  {
+   "submitted": "2024-08-11",
+   "timing": "before",
+   "amount": [
+    [
+     3,
+     "month"
+    ]
+   ],
+   "decided": "2024-11-12",
+   "success": true,
+   "id": "lwk647s",
+   "type": "eu"
+  },
+  {
+   "submitted": "2024-10-22",
+   "timing": "after",
+   "amount": [
+    [
+     2,
+     "month"
+    ]
+   ],
+   "decided": "2024-12-11",
+   "success": true,
+   "id": "m1i8jy3"
+  },
+  {
+   "submitted": "2024-12-11",
+   "timing": null,
+   "decided": "2025-02-03",
+   "success": true,
+   "id": "mas4yob"
+  },
+  {
+   "submitted": "2025-01-29",
+   "timing": "after",
+   "decided": "2025-03-07",
+   "success": true,
+   "id": "mfxztne"
+  },
+  {
+   "submitted": "2025-02-11",
+   "timing": "after",
+   "amount": [
+    [
+     4,
+     "year"
+    ]
+   ],
+   "decided": "2025-03-14",
+   "success": true,
+   "id": "mhq7re8"
+  },
+  {
+   "submitted": "2025-04-09",
+   "timing": "after",
+   "amount": [
+    [
+     2,
+     "month"
+    ]
+   ],
+   "decided": "2025-05-08",
+   "success": true,
+   "id": "msal4pm",
+   "type": "nl"
+  },
+  {
+   "submitted": "2025-10-22",
+   "timing": "before",
+   "amount": [
+    [
+     2,
+     "month"
+    ],
+    [
+     25,
+     "day"
+    ]
+   ],
+   "decided": "2026-01-20",
+   "success": true,
+   "id": "o0xfgei"
+  },
+  {
+   "submitted": "2025-11-02",
+   "timing": "before",
+   "amount": [
+    [
+     2,
+     "month"
+    ],
+    [
+     27,
+     "day"
+    ]
+   ],
+   "decided": "2026-01-29",
+   "success": true,
+   "id": "ny2siyy",
+   "type": "eu"
+  },
+  {
+   "submitted": "2025-10-23",
+   "timing": "before",
+   "amount": [
+    [
+     2.5,
+     "month"
+    ]
+   ],
+   "decided": "2026-01-26",
+   "success": true,
+   "id": "o1zoauc",
+   "type": "eu"
+  },
+  {
+   "submitted": "2025-12-02",
+   "timing": "before",
+   "amount": [
+    [
+     3,
+     "month"
+    ]
+   ],
+   "decided": "2026-03-02",
+   "success": true,
+   "id": "o4yo6du"
+  },
+  {
+   "submitted": "2026-02-07",
+   "timing": "after",
+   "amount": [
+    [
+     6,
+     "month"
+    ]
+   ],
+   "decided": "2026-03-24",
+   "success": true,
+   "id": "oc0wyt5"
+  },
+  {
+   "submitted": "2026-02-21",
+   "timing": null,
+   "decided": "2026-04-03",
+   "success": true,
+   "id": "ocolv7n"
+  },
+  {
+   "submitted": "2026-01-27",
+   "timing": "before",
+   "amount": [
+    [
+     3,
+     "month"
+    ]
+   ],
+   "decided": "2026-05-18",
+   "success": true,
+   "id": "ojusp9f",
+   "type": "eu"
+  },
+  {
+   "submitted": "2026-03-12",
+   "timing": "after",
+   "decided": "2026-04-20",
+   "success": true,
+   "id": "okvcv8v"
+  },
+  {
+   "submitted": "2026-05-29",
+   "timing": "after",
+   "amount": [
+    [
+     3,
+     "month"
+    ]
+   ],
+   "decided": "2026-07-12",
+   "success": true,
+   "id": "oqs01t7"
+  },
+  {
+   "submitted": "2026-05-09",
+   "timing": "after",
+   "decided": "2026-06-22",
+   "success": true,
+   "id": "otant3e"
+  },
+  {
+   "submitted": "2026-05-26",
+   "timing": "after",
+   "decided": "2026-08-24",
+   "success": true,
+   "id": "ov67g7m",
+   "type": "eu"
+  },
+  {
+   "submitted": "2026-05-08",
+   "timing": "before",
+   "amount": [
+    [
+     2,
+     "month"
+    ]
+   ],
+   "decided": "2026-08-18",
+   "success": true,
+   "id": "p4f0qv9",
+   "type": "eu"
+  },
+  {
+   "submitted": "2026-07-08",
+   "timing": "before",
+   "amount": [
+    [
+     2,
+     "month"
+    ]
+   ],
+   "decided": "2026-10-07",
+   "success": null,
+   "id": "p9zemjc"
+  },
+  {
+   "submitted": "2026-10-02",
+   "timing": "before",
+   "amount": [
+    [
+     3,
+     "month"
+    ]
+   ],
+   "decided": null,
+   "success": null,
+   "id": "pe0f14o"
+  },
+  {
+   "submitted": "2026-06-03",
+   "timing": "before",
+   "amount": [
+    [
+     3,
+     "month"
+    ]
+   ],
+   "approx": true,
+   "decided": "2026-11-20",
+   "success": true,
+   "id": "phox602",
+   "type": "eu"
+  },
+  {
+   "submitted": "2026-08-04",
+   "timing": "after",
+   "decided": "2026-10-18",
+   "success": true,
+   "id": "phx0sy1"
+  },
+  {
+   "submitted": "2024-05-29",
+   "timing": null,
+   "decided": "2024-06-14",
+   "success": true,
+   "id": "l9a5uur"
+  },
+  {
+   "submitted": "2026-09-07",
+   "timing": "before",
+   "amount": [
+    [
+     3,
+     "month"
+    ]
+   ],
+   "decided": null,
+   "success": null,
+   "id": "19rj1x1x0onts"
+  },
+  {
+   "submitted": "2026-10-12",
+   "timing": "after",
+   "amount": [
+    [
+     1,
+     "month"
+    ],
+    [
+     14,
+     "day"
+    ]
+   ],
+   "decided": null,
+   "success": null,
+   "id": "19seqzxaclew5"
+  },
+  {
+   "submitted": "2026-09-04",
+   "timing": "after",
+   "decided": null,
+   "success": null,
+   "id": "19spxb0us684i"
+  },
+  {
+   "submitted": "2023-11-16",
+   "timing": null,
+   "decided": "2023-12-03",
+   "success": true,
+   "id": "l9mgni9"
+  },
+  {
+   "submitted": "2024-09-25",
+   "timing": "after",
+   "amount": [
+    [
+     9,
+     "month"
+    ]
+   ],
+   "decided": "2024-11-07",
+   "success": true,
+   "id": "lu64p5w"
+  },
+  {
+   "submitted": "2024-10-15",
+   "timing": "after",
+   "amount": [
+    [
+     1,
+     "month"
+    ]
+   ],
+   "decided": "2024-12-10",
+   "success": true,
+   "id": "lxrzxvx"
+  },
+  {
+   "submitted": "2025-02-05",
+   "timing": "after",
+   "amount": [
+    [
+     3,
+     "year"
+    ]
+   ],
+   "decided": "2025-03-05",
+   "success": true,
+   "id": "mg6v4rb"
+  },
+  {
+   "submitted": "2025-02-14",
+   "timing": "after",
+   "amount": [
+    [
+     5,
+     "month"
+    ]
+   ],
+   "decided": "2025-03-06",
+   "success": true,
+   "id": "mgc9ari"
+  },
+  {
+   "submitted": "2025-02-05",
+   "timing": "before",
+   "amount": [
+    [
+     5,
+     "week"
+    ]
+   ],
+   "decided": "2025-03-13",
+   "success": true,
+   "id": "mhjyn8f"
+  },
+  {
+   "submitted": "2025-02-17",
+   "timing": "after",
+   "amount": [
+    [
+     2,
+     "week"
+    ]
+   ],
+   "decided": "2025-03-18",
+   "success": true,
+   "id": "mife2in"
+  },
+  {
+   "submitted": "2025-03-04",
+   "timing": "after",
+   "amount": [
+    [
+     5,
+     "month"
+    ]
+   ],
+   "decided": "2025-03-21",
+   "success": true,
+   "id": "mjzefvl"
+  },
+  {
+   "submitted": "2025-04-02",
+   "timing": "before",
+   "amount": [
+    [
+     1,
+     "week"
+    ]
+   ],
+   "decided": "2025-04-22",
+   "success": true,
+   "id": "moentlq"
+  },
+  {
+   "submitted": "2025-06-03",
+   "timing": "before",
+   "amount": [
+    [
+     3,
+     "month"
+    ]
+   ],
+   "decided": "2025-09-04",
+   "success": true,
+   "id": "n97p87m",
+   "type": "nl"
+  },
+  {
+   "submitted": "2025-07-30",
+   "timing": "before",
+   "amount": [
+    [
+     2.5,
+     "month"
+    ]
+   ],
+   "decided": "2025-10-20",
+   "success": true,
+   "id": "n9pb8ye"
+  },
+  {
+   "submitted": "2025-08-19",
+   "timing": "after",
+   "amount": [
+    [
+     1,
+     "week"
+    ]
+   ],
+   "decided": "2025-08-25",
+   "success": true,
+   "id": "naq3ewh"
+  },
+  {
+   "submitted": "2025-05-15",
+   "timing": null,
+   "decided": "2025-09-12",
+   "success": true,
+   "id": "ndttcj7",
+   "type": "eu"
+  },
+  {
+   "submitted": "2025-11-27",
+   "timing": "after",
+   "amount": [
+    [
+     8,
+     "month"
+    ]
+   ],
+   "decided": "2026-01-27",
+   "success": true,
+   "id": "nuhgqth",
+   "type": "nl"
+  },
+  {
+   "submitted": "2025-11-02",
+   "timing": "after",
+   "amount": [
+    [
+     1,
+     "year"
+    ]
+   ],
+   "approx": true,
+   "decided": "2025-12-19",
+   "success": true,
+   "id": "nuxorbg"
+  },
+  {
+   "submitted": "2025-11-05",
+   "timing": "before",
+   "amount": [
+    [
+     22,
+     "day"
+    ]
+   ],
+   "decided": "2026-02-16",
+   "success": true,
+   "id": "nx83h0b",
+   "type": "eu"
+  },
+  {
+   "submitted": "2025-10-26",
+   "timing": "before",
+   "amount": [
+    [
+     3,
+     "month"
+    ]
+   ],
+   "decided": "2026-01-26",
+   "success": true,
+   "id": "o1zcq5b",
+   "type": "eu"
+  },
+  {
+   "submitted": "2025-11-26",
+   "timing": "before",
+   "amount": [
+    [
+     2,
+     "day"
+    ]
+   ],
+   "decided": "2026-01-30",
+   "success": true,
+   "id": "o2p8z30"
+  },
+  {
+   "submitted": "2025-12-25",
+   "timing": "before",
+   "amount": [
+    [
+     5,
+     "day"
+    ]
+   ],
+   "decided": "2026-02-16",
+   "success": true,
+   "id": "o6a7s56",
+   "type": "eu"
+  },
+  {
+   "submitted": "2026-02-17",
+   "timing": "before",
+   "amount": [
+    [
+     2.75,
+     "month"
+    ]
+   ],
+   "decided": "2026-05-07",
+   "success": true,
+   "id": "ok2w7rl",
+   "type": "eu"
+  },
+  {
+   "submitted": "2026-04-05",
+   "timing": "after",
+   "decided": "2026-05-18",
+   "success": null,
+   "id": "oknsafa"
+  },
+  {
+   "submitted": "2026-04-23",
+   "timing": "after",
+   "decided": "2026-05-29",
+   "success": true,
+   "id": "oomaqpu"
+  },
+  {
+   "submitted": "2026-03-28",
+   "timing": "before",
+   "amount": [
+    [
+     1.5,
+     "month"
+    ]
+   ],
+   "decided": "2026-06-06",
+   "success": true,
+   "id": "oozjc45"
+  },
+  {
+   "submitted": "2026-04-29",
+   "timing": "after",
+   "decided": "2026-07-07",
+   "success": true,
+   "id": "op4vmbc"
+  },
+  {
+   "submitted": "2026-04-20",
+   "timing": "before",
+   "amount": [
+    [
+     3,
+     "month"
+    ]
+   ],
+   "approx": true,
+   "decided": "2026-08-26",
+   "success": true,
+   "id": "oxiyqwy",
+   "type": "eu"
+  },
+  {
+   "submitted": "2026-06-16",
+   "timing": "after",
+   "decided": "2026-08-20",
+   "success": true,
+   "id": "p4zt7ky",
+   "type": "eu"
+  },
+  {
+   "submitted": "2026-06-02",
+   "timing": "before",
+   "amount": [
+    [
+     3,
+     "month"
+    ]
+   ],
+   "decided": "2026-09-01",
+   "success": true,
+   "id": "p7519tw"
+  },
+  {
+   "submitted": "2026-07-24",
+   "timing": "after",
+   "decided": "2026-10-01",
+   "success": true,
+   "id": "p9xu75c",
+   "type": "eu"
+  },
+  {
+   "submitted": "2026-08-04",
+   "timing": "before",
+   "decided": "2026-11-12",
+   "success": true,
+   "id": "pasn3h0",
+   "type": "nl"
+  },
+  {
+   "submitted": "2026-04-24",
+   "timing": "after",
+   "decided": "2026-09-22",
+   "success": true,
+   "id": "pbf80az",
+   "type": "eu"
+  },
+  {
+   "submitted": "2026-08-01",
+   "timing": "before",
+   "amount": [
+    [
+     3,
+     "month"
+    ]
+   ],
+   "decided": "2026-11-09",
+   "success": true,
+   "id": "19sdj47hf5yua",
+   "type": "eu"
+  },
+  {
+   "submitted": "2026-09-04",
+   "timing": "after",
+   "amount": [
+    [
+     3,
+     "day"
+    ]
+   ],
+   "decided": "2026-11-26",
+   "success": true,
+   "id": "petv4k8"
+  },
+  {
+   "submitted": "2026-07-31",
+   "timing": "after",
+   "decided": "2026-10-12",
+   "success": true,
+   "id": "pfg0fhy",
+   "type": "eu"
+  },
+  {
+   "submitted": "2026-07-15",
+   "timing": "after",
+   "decided": null,
+   "success": null,
+   "id": "phoiu8m"
+  },
+  {
+   "submitted": "2026-07-21",
+   "timing": "before",
+   "amount": [
+    [
+     1.3,
+     "month"
+    ]
+   ],
+   "decided": "2026-11-25",
+   "success": true,
+   "id": "19rhgbqresuch",
+   "type": "nl"
+  },
+  {
+   "submitted": "2026-09-14",
+   "timing": "before",
+   "amount": [
+    [
+     10,
+     "day"
+    ]
+   ],
+   "decided": null,
+   "success": null,
+   "id": "19ro6c5qqx9yb"
+  },
+  {
+   "submitted": "2026-08-23",
+   "timing": "before",
+   "amount": [
+    [
+     3,
+     "month"
+    ]
+   ],
+   "decided": "2026-11-30",
+   "success": true,
+   "id": "19rrryemfe74w",
+   "type": "nl"
+  },
+  {
+   "submitted": "2026-09-08",
+   "timing": "before",
+   "amount": [
+    [
+     2.5,
+     "month"
+    ]
+   ],
+   "decided": null,
+   "success": null,
+   "id": "19siiv1q5g0bo"
+  },
+  {
+   "submitted": "2026-08-04",
+   "timing": "before",
+   "amount": [
+    [
+     3,
+     "month"
+    ]
+   ],
+   "approx": true,
+   "decided": "2026-11-02",
+   "success": true,
+   "id": "19s4pzwcptacg",
+   "type": "eu"
+  },
+  {
+   "submitted": "2026-08-19",
+   "timing": "after",
+   "amount": [
+    [
+     1,
+     "year"
+    ]
+   ],
+   "decided": null,
+   "success": null,
+   "id": "19scf238w1i8z"
+  },
+  {
+   "submitted": "2026-10-23",
+   "timing": "before",
+   "amount": [
+    [
+     2,
+     "month"
+    ]
+   ],
+   "approx": true,
+   "decided": null,
+   "success": null,
+   "id": "19sdjk9bckv4x"
+  },
+  {
+   "submitted": "2026-10-30",
+   "timing": "after",
+   "amount": [
+    [
+     2,
+     "month"
+    ]
+   ],
+   "decided": null,
+   "success": null,
+   "id": "19sdz33yfduht"
+  },
+  {
+   "submitted": "2025-06",
+   "timing": "before",
+   "amount": [
+    [
+     3,
+     "month"
+    ]
+   ],
+   "decided": "2025-09-01",
+   "success": true,
+   "id": "nbswklu",
+   "type": "nl"
+  },
+  {
+   "submitted": "2025-09-02",
+   "timing": "after",
+   "decided": "2025-09-24",
+   "success": true,
+   "id": "nc0wo03",
+   "type": "nl"
+  },
+  {
+   "submitted": "2025-06-02",
+   "timing": "after",
+   "amount": [
+    [
+     9,
+     "month"
+    ]
+   ],
+   "decided": "2025-09-24",
+   "success": true,
+   "id": "nc2pr7r",
+   "type": "eu"
+  },
+  {
+   "submitted": "2025-09-15",
+   "timing": "on",
+   "decided": "2025-09-23",
+   "success": true,
+   "id": "nggbqwl"
+  },
+  {
+   "submitted": "2025-11-22",
+   "timing": "before",
+   "amount": [
+    [
+     39,
+     "day"
+    ]
+   ],
+   "decided": "2026-02-03",
+   "success": true,
+   "id": "nxfti7m",
+   "type": "nl"
+  },
+  {
+   "submitted": "2025-11-21",
+   "timing": "before",
+   "amount": [
+    [
+     2.5,
+     "month"
+    ]
+   ],
+   "decided": "2026-04-02",
+   "success": true,
+   "id": "nxocdjx",
+   "type": "nl"
+  },
+  {
+   "submitted": "2025-12-08",
+   "timing": "after",
+   "amount": [
+    [
+     2,
+     "year"
+    ]
+   ],
+   "decided": "2026-02-09",
+   "success": true,
+   "id": "nydr4ve",
+   "type": "eu"
+  },
+  {
+   "submitted": "2026-01-05",
+   "timing": "before",
+   "amount": [
+    [
+     2,
+     "month"
+    ],
+    [
+     25,
+     "day"
+    ]
+   ],
+   "decided": "2026-03-30",
+   "success": true,
+   "id": "nye227z",
+   "type": "eu"
+  },
+  {
+   "submitted": "2025-12-23",
+   "timing": "after",
+   "amount": [
+    [
+     4,
+     "month"
+    ]
+   ],
+   "decided": "2026-02-11",
+   "success": true,
+   "id": "nyqwomr"
+  },
+  {
+   "submitted": "2025-11-17",
+   "timing": "after",
+   "amount": [
+    [
+     2,
+     "month"
+    ]
+   ],
+   "decided": "2026-03-23",
+   "success": true,
+   "id": "o0gi8ar",
+   "type": "eu"
+  },
+  {
+   "submitted": "2025-12-18",
+   "timing": "before",
+   "amount": [
+    [
+     12,
+     "day"
+    ]
+   ],
+   "decided": "2026-02-10",
+   "success": true,
+   "id": "o3m1o0p",
+   "type": "eu"
+  },
+  {
+   "submitted": "2026-03-11",
+   "timing": null,
+   "decided": "2026-08-05",
+   "success": null,
+   "id": "ok3w5jk"
+  },
+  {
+   "submitted": "2026-07-25",
+   "timing": "before",
+   "amount": [
+    [
+     2,
+     "month"
+    ]
+   ],
+   "decided": "2026-10-08",
+   "success": true,
+   "id": "p9x4iaa"
+  },
+  {
+   "submitted": "2026-09-16",
+   "timing": "after",
+   "decided": null,
+   "success": null,
+   "id": "pacn4x8"
+  },
+  {
+   "submitted": "2026-07-15",
+   "timing": "after",
+   "decided": "2026-09-23",
+   "success": true,
+   "id": "pbq92lx",
+   "type": "eu"
+  },
+  {
+   "submitted": "2026-08-01",
+   "timing": "before",
+   "amount": [
+    [
+     1,
+     "month"
+    ]
+   ],
+   "decided": "2026-10-20",
+   "success": true,
+   "id": "pgx9zy7",
+   "type": "nl"
+  },
+  {
+   "submitted": "2026-06-08",
+   "timing": null,
+   "decided": null,
+   "success": true,
+   "id": "php3wc9",
+   "type": "nl"
+  },
+  {
+   "submitted": "2026-07-24",
+   "timing": null,
+   "decided": null,
+   "success": null,
+   "id": "p9y4p2x"
+  },
+  {
+   "submitted": "2026-05-27",
+   "timing": "before",
+   "amount": [
+    [
+     3,
+     "month"
+    ]
+   ],
+   "decided": null,
+   "success": true,
+   "id": "p76e4po"
+  },
+  {
+   "submitted": "2026-08-17",
+   "timing": "before",
+   "amount": [
+    [
+     1.5,
+     "month"
+    ]
+   ],
+   "decided": "2026-11-08",
+   "success": true,
+   "id": "peqb9kd",
+   "type": "eu"
+  },
+  {
+   "submitted": "2026-08-31",
+   "timing": "before",
+   "amount": [
+    [
+     3,
+     "month"
+    ]
+   ],
+   "decided": "2026-12-01",
+   "success": true,
+   "id": "19sx3t47r5okh",
+   "type": "eu"
+  },
+  {
+   "submitted": "2026-10-15",
+   "timing": "after",
+   "amount": [
+    [
+     9,
+     "month"
+    ]
+   ],
+   "decided": "2026-11-23",
+   "success": true,
+   "id": "19t2fz4tyny5f",
+   "type": "nl"
+  },
+  {
+   "submitted": "2026-11-17",
+   "timing": "after",
+   "decided": "2026-11-23",
+   "success": true,
+   "id": "19t2hr722a8bo",
+   "type": "nl"
+  },
+  {
+   "submitted": "2026-09-16",
+   "timing": "before",
+   "amount": [
+    [
+     4,
+     "week"
+    ]
+   ],
+   "decided": null,
+   "success": null,
+   "id": "19t4c34w6owww"
+  },
+  {
+   "submitted": "2026-10-15",
+   "timing": "after",
+   "decided": "2026-11-27",
+   "success": true,
+   "id": "19tafbqq6zelc",
+   "type": "nl"
+  },
+  {
+   "submitted": "2026-11-27",
+   "timing": "after",
+   "amount": [
+    [
+     2,
+     "month"
+    ]
+   ],
+   "decided": null,
+   "success": null,
+   "id": "19t9hacqggwx1"
+  },
+  {
+   "submitted": "2026-11-23",
+   "timing": "before",
+   "amount": [
+    [
+     3,
+     "month"
+    ]
+   ],
+   "decided": null,
+   "success": null,
+   "id": "19t9u090h8339"
+  },
+  {
+   "submitted": "2026-11-27",
+   "timing": "before",
+   "amount": [
+    [
+     3,
+     "month"
+    ]
+   ],
+   "approx": true,
+   "decided": null,
+   "success": null,
+   "id": "19t9q7rd2i8pu"
+  },
+  {
+   "submitted": "2026-12-02",
+   "timing": "before",
+   "amount": [
+    [
+     1,
+     "month"
+    ]
+   ],
+   "decided": null,
+   "success": null,
+   "id": "19tj8he6j4cdd"
+  },
+  {
+   "submitted": "2026-11-24",
+   "timing": "after",
+   "amount": [
+    [
+     2,
+     "month"
+    ]
+   ],
+   "decided": null,
+   "success": null,
+   "id": "19tk77pj3ylyb"
+  },
+  {
+   "submitted": "2026-11-16",
+   "timing": null,
+   "decided": null,
+   "success": null,
+   "id": "19tk8qu5v6xlt"
+  },
+  {
+   "submitted": "2026-08-28",
+   "timing": "before",
+   "amount": [
+    [
+     2,
+     "month"
+    ]
+   ],
+   "decided": "2026-12-02",
+   "success": true,
+   "id": "19tkdbtf5t2g0",
+   "type": "nl"
+  },
+  {
+   "submitted": "2026-10-20",
+   "timing": "after",
+   "amount": [
+    [
+     2,
+     "year"
+    ]
+   ],
+   "decided": null,
+   "success": null,
+   "id": "19tluvmgxrxcy"
+  },
+  {
+   "submitted": "2026-09-04",
+   "timing": null,
+   "decided": null,
+   "success": null,
+   "id": "19t4i0whvly1w"
+  }
+ ]
+}
